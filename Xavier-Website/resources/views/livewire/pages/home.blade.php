@@ -3,5 +3,5 @@
     @livewire('info')
     @livewire('faqs')
     @livewire('contact-us')
-    <x-footer />
+    <x-footer />  
 </div>
